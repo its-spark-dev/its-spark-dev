@@ -1,79 +1,28 @@
-# Exploring how software systems behave beyond the textbook 🌱
+# Hi, I'm Sang Park 👋
 
-Computer Science student at **The Ohio State University**  
-Building systems, exploring ideas, and growing as a software engineer.
+Computer Science & Engineering student at **The Ohio State University** · Graduating May 2027
 
----
+I build reliable software systems across backend development, data infrastructure, and applied AI. I am currently an undergraduate researcher at OSU's Driving Simulation Laboratory and previously interned in software engineering at Fasoo AI.
 
-## 👋 About me
+**Open to U.S. new-grad software engineering opportunities starting in 2027.**
 
-I’m a CS student interested in **how software systems are built, scaled, and used in the real world**.
+## Selected projects
 
-Recently, I’ve been working as an undergraduate researcher in a Driving Simulation Lab, where I design and improve Python-based tooling for research workflows. Through this work, I’ve gained hands-on experience with data processing, testing, and performance trade-offs, but I don’t see myself as limited to any single niche.
+| Project | Focus |
+| --- | --- |
+| [ToolLayer AI](https://github.com/its-spark-dev/toollayer-ai) | OpenAPI-to-tool platform with signed deployment snapshots and end-to-end verification |
+| [HauntGraph](https://github.com/its-spark-dev/HauntGraph) | AI-agent outcome verification using independently observed evidence |
+| [DuckLake Performance Benchmarks](https://github.com/its-spark-dev/ducklake-performance-benchmarks) | Reproducible metadata-query benchmarks and upstream regression validation |
+| [GridGuide](https://github.com/its-spark-dev/GridGuide) | Explainable outage-restoration planning prototype, evaluated in simulation |
+| [OCI Capacity-Aware Provisioner](https://github.com/its-spark-dev/oci-capacity-aware-provisioner) | Resilient cloud provisioning CLI with retry and recovery safeguards |
+| [NTP Sync Lab](https://github.com/its-spark-dev/ntp-sync-lab) | Team-built network measurement and clock synchronization experiments |
 
-I’m still exploring, learning, and expanding:  
-from backend systems and tooling  
-to performance, infrastructure, and developer-facing software.
+## Technical interests
 
----
+- Backend APIs, distributed systems, and developer tooling
+- Data infrastructure, databases, and reproducible performance analysis
+- Applied AI systems, automated testing, and software reliability
 
-## 🔍 What I’m exploring
+**Tools I work with:** Python, Java, TypeScript, SQL, FastAPI, React, PostgreSQL, DuckDB, DuckLake, pytest, Docker, GitHub Actions
 
-- 🧱 Software engineering fundamentals (data structures, design, testing)
-- ⚙️ Backend and systems-oriented development
-- 📈 Performance, scalability, and real-world trade-offs
-- 🛠 Tooling that helps people work more effectively
-- 🧪 Research-driven and user-centered engineering
-
-_(This list is intentionally open-ended.)_
-
----
-
-## 🧩 Selected work
-
-- **OSU Driving Simulation Lab – pydre**
-  - Python tooling for processing large-scale driving simulation data
-  - Contributed features, refactors, and test coverage improvements
-  - Focus on correctness, maintainability, and practical performance
-
-- **Parallelism Benchmark (pydre)**
-  - Explored how threading and multiprocessing behave under different workloads
-  - Built reproducible benchmarks and analysis pipelines
-  - Learned that performance is about trade-offs, not just “more parallelism”
- 
-- **CSV vs Parquet Benchmark**
-  - Investigated how data format choices impact real Python workflows
-  - Compared readability, flexibility, and performance trade-offs
-  - Used Polars to ground format decisions in measurement rather than assumptions
-
-_(More projects live in individual repositories.)_
-
----
-
-## 🌐 Beyond code
-
-Outside of engineering, I care a lot about **communication and people**.
-
-- 🎨 Adobe Student Ambassador — leading hands-on workshops
-- 📹 Content creator with **13M+ views**, explaining ideas to broad audiences
-- 🌍 Experience working across cultures and disciplines
-
-I believe good software is built by people who can think clearly *and* communicate well.
-
----
-
-## 🚀 Currently
-
-- 🎓 CS @ OSU (Class of 2027)
-- 🔍 Exploring Software Engineering Internships (Summer 2026)
-- 🛠 Building, learning, and staying curious
-
----
-
-## Building in progress
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=its-spark-dev&theme=github-dark)
-
----
-
-Thanks for stopping by 🙂
+[LinkedIn](https://www.linkedin.com/in/park3283/) · [GitHub](https://github.com/its-spark-dev)

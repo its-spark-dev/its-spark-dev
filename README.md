@@ -26,6 +26,16 @@ I build reliable software systems across backend development, data infrastructur
 
 Both products are currently in development and preparing for launch.
 
+## GitHub at a glance
+
+<p align="center">
+  <img alt="GitHub contribution summary, 2077 theme" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=its-spark-dev&amp;theme=2077&amp;animation=draw" />
+</p>
+<p align="center">
+  <img width="47%" alt="GitHub statistics, 2077 theme" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=its-spark-dev&amp;theme=2077&amp;animation=load" />
+  <img width="47%" alt="Public repository language distribution, 2077 theme" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=its-spark-dev&amp;theme=2077&amp;animation=draw" />
+</p>
+
 ## Technical toolkit
 
 **Languages**  

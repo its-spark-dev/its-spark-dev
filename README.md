@@ -19,6 +19,13 @@ I build reliable software systems across backend development, data infrastructur
 | [OCI Capacity-Aware Provisioner](https://github.com/its-spark-dev/oci-capacity-aware-provisioner) | Resilient cloud provisioning CLI with retry and recovery safeguards |
 | [NTP Sync Lab](https://github.com/its-spark-dev/ntp-sync-lab) | Team-built network measurement and clock synchronization experiments |
 
+## 🚧 Currently Building
+
+- **MOA** — An AI-powered content intelligence SaaS, starting with iOS content capture and organization, with planned expansion into macOS workflows, MCP integrations, and vision-language capabilities.
+- **GlyphDNA** — A handwriting personalization SaaS that transforms handwritten input into personalized digital typography.
+
+Both products are currently in development and preparing for launch.
+
 ## Technical toolkit
 
 **Languages**  

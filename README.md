@@ -19,6 +19,12 @@ I build reliable software systems across backend development, data infrastructur
 | [OCI Capacity-Aware Provisioner](https://github.com/its-spark-dev/oci-capacity-aware-provisioner) | Resilient cloud provisioning CLI with retry and recovery safeguards |
 | [NTP Sync Lab](https://github.com/its-spark-dev/ntp-sync-lab) | Team-built network measurement and clock synchronization experiments |
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile/snake-light.svg" />
+  <img alt="Animated snake traversing my GitHub contribution calendar" src="./assets/profile/snake-light.svg" />
+</picture>
+
 ## 🚧 Currently Building
 
 - **MOA** — An AI-powered content intelligence SaaS, starting with iOS content capture and organization, with planned expansion into macOS workflows, MCP integrations, and vision-language capabilities.
@@ -55,6 +61,12 @@ Both products are currently in development and preparing for launch.
 - Applied AI systems, automated testing, and software reliability
 
 </details>
+
+## Contribution city
+
+<p align="center">
+  <img width="90%" alt="3D city visualizing my GitHub contributions" src="./assets/profile/contribution-city.svg" />
+</p>
 
 <details>
 <summary><strong>Explore my GitHub activity</strong></summary>

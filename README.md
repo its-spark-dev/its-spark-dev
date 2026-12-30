@@ -10,14 +10,44 @@ I build reliable software systems across backend development, data infrastructur
 
 ## Selected projects
 
-| Project | Focus |
-| --- | --- |
-| [ToolLayer AI](https://github.com/its-spark-dev/toollayer-ai) | OpenAPI-to-tool platform with signed deployment snapshots and end-to-end verification |
-| [HauntGraph](https://github.com/its-spark-dev/HauntGraph) | AI-agent outcome verification using independently observed evidence |
-| [DuckLake Performance Benchmarks](https://github.com/its-spark-dev/ducklake-performance-benchmarks) | Reproducible metadata-query benchmarks and [upstream regression validation](https://github.com/PeterVanHolland/ducklake/pull/235) |
-| [GridGuide](https://github.com/its-spark-dev/GridGuide) | Explainable outage-restoration planning prototype, evaluated in simulation |
-| [OCI Capacity-Aware Provisioner](https://github.com/its-spark-dev/oci-capacity-aware-provisioner) | Resilient cloud provisioning CLI with retry and recovery safeguards |
-| [NTP Sync Lab](https://github.com/its-spark-dev/ntp-sync-lab) | Team-built network measurement and clock synchronization experiments |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/its-spark-dev/toollayer-ai"><img src="https://raw.githubusercontent.com/its-spark-dev/toollayer-ai/main/docs/assets/social-preview.png" alt="ToolLayer AI project preview" width="100%" /></a>
+      <br /><strong><a href="https://github.com/its-spark-dev/toollayer-ai">ToolLayer AI</a></strong>
+      <br />OpenAPI-to-tool platform with signed deployment snapshots and end-to-end verification
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/its-spark-dev/HauntGraph"><img src="https://raw.githubusercontent.com/its-spark-dev/HauntGraph/main/docs/assets/hauntgraph-banner.png" alt="HauntGraph project preview" width="100%" /></a>
+      <br /><strong><a href="https://github.com/its-spark-dev/HauntGraph">HauntGraph</a></strong>
+      <br />AI-agent outcome verification using independently observed evidence
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/its-spark-dev/ducklake-performance-benchmarks"><img src="./assets/profile/ducklake-social-preview.svg" alt="DuckLake Performance Benchmarks project preview" width="100%" /></a>
+      <br /><strong><a href="https://github.com/its-spark-dev/ducklake-performance-benchmarks">DuckLake Performance Benchmarks</a></strong>
+      <br />Reproducible metadata-query benchmarks and <a href="https://github.com/PeterVanHolland/ducklake/pull/235">upstream regression validation</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/its-spark-dev/GridGuide"><img src="https://raw.githubusercontent.com/its-spark-dev/GridGuide/main/docs/media/social-preview/gridguide-social-preview.jpg" alt="GridGuide project preview" width="100%" /></a>
+      <br /><strong><a href="https://github.com/its-spark-dev/GridGuide">GridGuide</a></strong>
+      <br />Explainable outage-restoration planning prototype, evaluated in simulation
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/its-spark-dev/oci-capacity-aware-provisioner"><img src="https://raw.githubusercontent.com/its-spark-dev/oci-capacity-aware-provisioner/main/docs/social-preview.jpg" alt="OCI Capacity-Aware Provisioner project preview" width="100%" /></a>
+      <br /><strong><a href="https://github.com/its-spark-dev/oci-capacity-aware-provisioner">OCI Capacity-Aware Provisioner</a></strong>
+      <br />Resilient cloud provisioning CLI with retry and recovery safeguards
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/its-spark-dev/ntp-sync-lab"><img src="https://raw.githubusercontent.com/its-spark-dev/ntp-sync-lab/main/docs/images/social-preview.png" alt="NTP Sync Lab project preview" width="100%" /></a>
+      <br /><strong><a href="https://github.com/its-spark-dev/ntp-sync-lab">NTP Sync Lab</a></strong>
+      <br />Team-built network measurement and clock synchronization experiments
+    </td>
+  </tr>
+</table>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/snake-dark.svg" />
@@ -27,8 +57,13 @@ I build reliable software systems across backend development, data infrastructur
 
 ## 🚧 Currently Building
 
-- **MOA** — An AI-powered content intelligence SaaS, starting with iOS content capture and organization, with planned expansion into macOS workflows, MCP integrations, and vision-language capabilities.
-- **GlyphDNA** — A handwriting personalization SaaS that transforms handwritten input into personalized digital typography.
+<img src="./assets/profile/moa-name.svg" alt="MOA" width="74" height="31" />
+
+An AI-powered content intelligence SaaS, starting with iOS content capture and organization, with planned expansion into macOS workflows, MCP integrations, and vision-language capabilities.
+
+<img src="./assets/profile/glyphdna-name.svg" alt="GlyphDNA" width="132" height="31" />
+
+A handwriting personalization SaaS that transforms handwritten input into personalized digital typography.
 
 Both products are currently in development and preparing for launch.
 
